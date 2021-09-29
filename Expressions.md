@@ -1,0 +1,1 @@
+An expression is something that can result in a value.
