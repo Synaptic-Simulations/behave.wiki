@@ -1,6 +1,15 @@
 - [Home](https://github.com/Synaptic-Simulations/behave/wiki/Home)
 - [Projects](https://github.com/Synaptic-Simulations/behave/wiki/Projects)
 - [Templates](https://github.com/Synaptic-Simulations/behave/wiki/Templates)
+    - [Use](https://github.com/Synaptic-Simulations/behave/wiki/Use)
+    - [Component](https://github.com/Synaptic-Simulations/behave/wiki/Component)
+    - [Animation](https://github.com/Synaptic-Simulations/behave/wiki/Animation)
+    - [Visible](https://github.com/Synaptic-Simulations/behave/wiki/Visible)
+    - [Emissive](https://github.com/Synaptic-Simulations/behave/wiki/Emissive)
+    - Interaction
+    - Events
+    - Update
+    - InputEvent
 - Other
     - [Types](https://github.com/Synaptic-Simulations/behave/wiki/Types)
     - [Expressions](https://github.com/Synaptic-Simulations/behave/wiki/Expressions)
