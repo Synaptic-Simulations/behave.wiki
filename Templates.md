@@ -10,10 +10,10 @@ The template can then generate behavior expressions according to the arguments i
 
 `behave` has many behavior expressions:
 1. [`use`](https://github.com/Synaptic-Simulations/behave/wiki/Use)
-2. `component`
-3. `animation`
-4. `visible`
-5. `emissive`
+2. [`component`](https://github.com/Synaptic-Simulations/behave/wiki/Component)
+3. [`animation`](https://github.com/Synaptic-Simulations/behave/wiki/Animation)
+4. [`visiblity`](https://github.com/Synaptic-Simulations/behave/wiki/Visiblity)
+5. [`emissive`](https://github.com/Synaptic-Simulations/behave/wiki/Emissive)
 6. `interaction`
 7. `events`
 8. `update`
