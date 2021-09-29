@@ -1,5 +1,6 @@
 - [Home](https://github.com/Synaptic-Simulations/behave/wiki/Home)
 - [Projects](https://github.com/Synaptic-Simulations/behave/wiki/Projects)
+- [Templates](https://github.com/Synaptic-Simulations/behave/wiki/Templates)
 - Other
     - [Types](https://github.com/Synaptic-Simulations/behave/wiki/Types)
     - [Expressions](https://github.com/Synaptic-Simulations/behave/wiki/Expressions)
