@@ -79,12 +79,14 @@ They are defined:
 ```rs
 struct <ident> {
     <ident>: <type>,
+    <ident>: <type> = <expr>,
     ...
 }
 /// Which would be something like:
 struct MyStruct {
     a_number: num,
-    a_string: str
+    a_string: str,
+    a_default: str = "Hello"
 }
 ```
 
