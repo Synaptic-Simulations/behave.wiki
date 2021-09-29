@@ -54,7 +54,7 @@ behavior {
 }
 ```
 
-The `behavior` element contains a list of template expressions or variable declarations.
+The `behavior` element contains a list of behavior expressions or variable declarations.
 
 ## Secondary Files
 
