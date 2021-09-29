@@ -63,3 +63,11 @@ All the secondary files can contain a list of items:
 2. [`enum`s](https://github.com/Synaptic-Simulations/behave/wiki/Types#Enums)
 3. `template`s
 4. functions (`fn`)
+
+Functions are declared much like in [here](https://github.com/Synaptic-Simulations/behave/wiki/Types#Functions), 
+but since they are items you need to add an `<ident>` between the `fn` and argument list:
+```rs
+fn <ident>(<args>) -> <ret> {
+    <code>
+}
+```
