@@ -1,6 +1,6 @@
 The `visible` expression lets you control the visibility of a component.
 
-You can visibility expressions like:
+You can create visibility expressions like:
 ```rs
 visible <code>
 // Which becomes:
