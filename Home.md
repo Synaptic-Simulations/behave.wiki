@@ -10,8 +10,8 @@ Start by learning how to [create a project](https://github.com/Synaptic-Simulati
 Simply put the executable wherever you want, and it'll JustWork<sup>TM</sup>.
 
 To compile, invoke the compiler as `behavec --output <OUTPUT> <FILE>` or `behavec <FILE> -o <OUTPUT>`, or any other command-line combinations you wish.
-1. `<FILE>`: This is the path to the main file of your `behave` project.
-2. `<OUTPUT>`: This is the path to the output file. This will most probably be `models/<some_xml_file>.xml`.
+1. `FILE`: This is the path to the main file of your `behave` project.
+2. `OUTPUT`: This is the path to the output file. This will most probably be `models/<some_xml_file>.xml`.
 
 
 
