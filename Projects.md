@@ -50,18 +50,18 @@ The `behavior` element defines how the model will `behave` (haha get it). It is 
 It is written:
 ```rs
 behavior {
-    <template_expressions_or_declarations>
+    <behavior_expressions_or_declarations>
 }
 ```
 
-The `behavior` element contains a list of behavior expressions or [variable declarations](https://github.com/Synaptic-Simulations/behave/wiki/Statements#Variables).
+The `behavior` element contains a list of [behavior expressions](https://github.com/Synaptic-Simulations/behave/wiki/Templates) or [variable declarations](https://github.com/Synaptic-Simulations/behave/wiki/Statements#Variables).
 
 ## Secondary Files
 
 All the secondary files can contain a list of items:
 1. [`struct`s](https://github.com/Synaptic-Simulations/behave/wiki/Types#Structs)
 2. [`enum`s](https://github.com/Synaptic-Simulations/behave/wiki/Types#Enums)
-3. `template`s
+3. [`template`s](https://github.com/Synaptic-Simulations/behave/wiki/Templates)
 4. functions (`fn`)
 
 Functions are declared much like in [here](https://github.com/Synaptic-Simulations/behave/wiki/Types#Functions), 
