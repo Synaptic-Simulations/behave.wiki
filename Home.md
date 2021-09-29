@@ -2,7 +2,7 @@ Welcome to the behave guide!
 
 Here you're going to learn how to use `behave` in your projects, and hopefully, these docs are better than A:b:oso's.
 
-Start by learning how to create a project.
+Start by learning how to [create a project](https://github.com/Synaptic-Simulations/behave/wiki/Projects).
 
 ## Using the compiler
 
