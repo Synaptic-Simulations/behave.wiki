@@ -4,7 +4,7 @@
     - [Use](https://github.com/Synaptic-Simulations/behave/wiki/Use)
     - [Component](https://github.com/Synaptic-Simulations/behave/wiki/Component)
     - [Animation](https://github.com/Synaptic-Simulations/behave/wiki/Animation)
-    - [Visible](https://github.com/Synaptic-Simulations/behave/wiki/Visible)
+    - [Visiblity](https://github.com/Synaptic-Simulations/behave/wiki/Visiblity)
     - [Emissive](https://github.com/Synaptic-Simulations/behave/wiki/Emissive)
     - Interaction
     - Events
