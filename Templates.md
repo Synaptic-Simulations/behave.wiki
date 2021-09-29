@@ -14,7 +14,7 @@ The template can then generate behavior expressions according to the arguments i
 3. [`animation`](https://github.com/Synaptic-Simulations/behave/wiki/Animation)
 4. [`visiblity`](https://github.com/Synaptic-Simulations/behave/wiki/Visiblity)
 5. [`emissive`](https://github.com/Synaptic-Simulations/behave/wiki/Emissive)
-6. `interaction`
+6. [`interaction`](https://github.com/Synaptic-Simulations/behave/wiki/Interaction)
 7. `events`
 8. `update`
 9. `inputevent`
