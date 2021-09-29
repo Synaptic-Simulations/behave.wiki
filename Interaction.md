@@ -25,7 +25,9 @@ enum MouseEvent {
     WheelUp, // Wheel moved up
     WheelDown // Wheel moved down
 }
+```
 
+```rs
 // A cursor that the simulator can display
 enum Cursor {
     None,
@@ -47,7 +49,9 @@ enum Cursor {
     LeftRightArrows,
     DiagonalArrows
 }
+```
 
+```rs
 // An enum that defines a part of the interaction hitbox.
 enum Hitbox {
     Left, // The left side of the hitbox
