@@ -1,0 +1,3 @@
+- [Home](https://github.com/Synaptic-Simulations/behave/wiki/Home)
+- [Projects](https://github.com/Synaptic-Simulations/behave/wiki/Projects)
+- [Types](https://github.com/Synaptic-Simulations/behave/wiki/Types)
