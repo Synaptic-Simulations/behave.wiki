@@ -54,7 +54,7 @@ Sum types are denoted by `<type> | <type> | <type>`.
 
 They can be instantiated with any of the allowed types.
 
-### Function types
+### Functions
 
 `behave` has first-class functions (I don't know why).
 
