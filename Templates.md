@@ -23,8 +23,12 @@ The template can then generate behavior expressions according to the arguments i
 
 A template definition has the form:
 ```rs
-template <ident>(<args>) {
+template <ident>(<ident>: <type>, <ident>: <type> = <expr>) {
     <anything_that_can_go_in_behavior>
+}
+// This would be:
+template MyTemplate(node: str, id: num = 0) {
+    // Stuff
 }
 ```
 
@@ -32,3 +36,5 @@ template <ident>(<args>) {
 1. Any behavior expression
 2. An expression that either evaluates into a behavior expressions or `none` (like `if`s and `switch`es.
 3. [Variable declarations](https://github.com/Synaptic-Simulations/behave/wiki/Statements#Variables).
+
+Templates can also have default arguments.
