@@ -54,7 +54,7 @@ behavior {
 }
 ```
 
-The `behavior` element contains a list of behavior expressions or variable declarations.
+The `behavior` element contains a list of behavior expressions or [variable declarations](https://github.com/Synaptic-Simulations/behave/wiki/Statements#Variables).
 
 ## Secondary Files
 
