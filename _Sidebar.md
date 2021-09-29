@@ -3,3 +3,4 @@
 - Other
     - [Types](https://github.com/Synaptic-Simulations/behave/wiki/Types)
     - [Expressions](https://github.com/Synaptic-Simulations/behave/wiki/Expressions)
+    - [Statements](https://github.com/Synaptic-Simulations/behave/wiki/Statements)
