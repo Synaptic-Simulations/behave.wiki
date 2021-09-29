@@ -55,3 +55,11 @@ behavior {
 ```
 
 The `behavior` element contains a list of template expressions or variable declarations.
+
+## Secondary Files
+
+All the secondary files can contain a list of items:
+1. `struct`s
+2. `enum`s
+3. `template`s
+4. functions (`fn`)
