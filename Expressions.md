@@ -114,6 +114,22 @@ You can call functions:
 my_function(1 + 1)
 ```
 
+`behave` has an inbuilt function for formatting: `format`. 
+Don't try to pass it as an argument anywhere or do anything with it other than call it.
+You'll probably crash the compiler.
+
+Use it like:
+```rs
+format("String I want to format: {}", 420);
+```
+
+Format replacements are denoted by `{}`, and currently there is no way to change how to format values.
+
+The types that can be formatted are:
+1. `str`
+2. `num`
+3. `bool`
+
 ### Ifs
 
 You can have branching in expressions:
