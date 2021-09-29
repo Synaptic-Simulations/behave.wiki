@@ -59,7 +59,7 @@ The `behavior` element contains a list of template expressions or variable decla
 ## Secondary Files
 
 All the secondary files can contain a list of items:
-1. `struct`s
+1. [`struct`s](https://github.com/Synaptic-Simulations/behave/wiki/Types)
 2. `enum`s
 3. `template`s
 4. functions (`fn`)
