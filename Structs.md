@@ -1,0 +1,1 @@
+A `struct` is simply a container of values.
