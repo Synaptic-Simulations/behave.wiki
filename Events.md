@@ -19,3 +19,30 @@ struct Event {
     effects: [str] = [] // The effects to play when the Event is triggered
 }
 ```
+
+You can create events like:
+```rs
+events <name: expr> = <events: expr>
+// Which would be:
+events name = [
+    Event {
+        time: 0.1,
+        direction: Direction.Forward,
+        sounds: [
+            "MySound",
+            "SomeOtherSound"
+        ]
+    },
+    Event {
+        time: 0.5,
+        direction: Direction.Forward,
+        effects: [
+            "ElevatorPuffEffect"
+        ]
+    }
+]
+```
+
+`name`: The name of the animation to trigger the `Event`s on.
+
+`events`: An array of `Event`s.
