@@ -7,7 +7,7 @@
     - [Visiblity](https://github.com/Synaptic-Simulations/behave/wiki/Visiblity)
     - [Emissive](https://github.com/Synaptic-Simulations/behave/wiki/Emissive)
     - [Interaction](https://github.com/Synaptic-Simulations/behave/wiki/Interaction)
-    - Events
+    - [Events](https://github.com/Synaptic-Simulations/behave/wiki/Events)
     - Update
     - InputEvent
 - Other
