@@ -106,7 +106,7 @@ inputevent "MyInputEvent" {
     set: Setter {
         params: [@{ p0 }],
         set: @{ @"O:InputEventValue, Bool" = p0 },
-        bindings: []
+        bindings: [none]
     }
 }
 ```
