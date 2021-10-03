@@ -20,7 +20,7 @@ struct Event {
 }
 ```
 
-You can create events like:
+You can create `event`s like:
 ```rs
 events <name: expr> = <events: expr>
 // Which would be:
