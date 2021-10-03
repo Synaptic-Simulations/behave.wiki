@@ -2,7 +2,7 @@ Interactions are one of the most important parts of ModelBehaviors.
 
 They are also one of the most complex parts.
 
-`interaction` uses multiple inbuilt `enum`s, all of which are defined here:
+`interaction` uses multiple inbuilt `enum`s and `struct`s, all of which are defined here:
 ```rs
 // An enum that defines a mouse event.
 enum MouseEvent {
@@ -62,7 +62,40 @@ enum Hitbox {
 }
 ```
 
+```rs
+// An axis for interaction
+enum Axis {
+    X, // The X axis (left and right)
+    Y, // The Y axis (up and down)
+    Any // Both axes (or neither)
+}
+```
 
+```rs
+// A (legacy) tooltip that changes based upon an animation (or cursor).
+struct AnimTooltip {
+    percent: num | none = none, // The normalized animation value (0 to 1) at which the tooltip will appear.
+    cursor: Cursor | none = none, // The mouse cursor at which the tooltip will appear
+    value: str // The value of the tooltip, using the legacy tooltip IDs.
+}
+```
+
+```rs
+// A normal drag, where you can decide how to process it
+struct NormalDrag {
+    axis: Axis, // The axis you will use to process the drag.
+    scalar: num // A value that the simulator uses to scale the values of `(M:RelativeX)` and `(M:RelativeY)`
+}
+```
+
+```rs
+// A drag that is along the path of an animation
+struct TrajectoryDrag {
+    anim: str, // The animation to use for the drag
+    node: str, // The GLTF node affected by the animation
+    sync: bool, // If the animation should be synced with the drag
+    use_lag: bool, // If the animation `lag` should be used while syncing the animation
+}
 
 You can create an `interaction` like:
 ```rs
@@ -75,7 +108,10 @@ interaction {
     lock_callback: <expr>,
     tooltip_title: <expr>,
     lock_tooltips: <expr>,
-    can_lock: <expr>
+    animated_tooltips: <expr>,
+    can_lock: <expr>,
+    cursor_animated: <expr>,
+    drag_mode: <expr>
 }
 // This will become:
 interaction {
@@ -91,7 +127,13 @@ interaction {
     },
     tooltip_title: @{ "Interactable Elevators" },
     lock_tooltips: ["MyInputEvent"],
-    can_lock: false
+    animated_tooltips: [],
+    can_lock: false,
+    cursor_animated: false,
+    drag_mode: NormalDrag {
+        axis: Axis.Any,
+        scalar: 1
+    }
 }
 ```
 
@@ -115,4 +157,10 @@ These are the cursors that will appear while the mouse is hovering above the com
 
 `lock_tooltips`: The `InputEvent`s to use as tooltips in `Lock` mode. I don't know why there are multiple.
 
+`animated_tooltips`: An array of `AnimTooltip`s.
+
 `can_lock`: If the control can be locked or if it is just a click-based interaction (`bool`).
+
+`cursor_animated`: If the cursor is animated or not. This tells the sim that the switch has a limit to its motion, so when the animation value reaches `0`, the left and down cursors will be replaced with one that indicates 'invalid', and when it reaches `1`, the right and up cursors will be replaced.
+
+`drag_mode`: The mode of dragging used. Can be either `NormalDrag` or `TrajectoryDrag` (has a type `NormalDrag | TrajectoryDrag`).
