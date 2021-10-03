@@ -128,7 +128,7 @@ interaction {
     },
     tooltip_title: @{ "Interactable Elevators" },
     lock_tooltips: ["MyInputEvent"],
-    animated_tooltips: [],
+    animated_tooltips: [none],
     can_lock: false,
     cursor_animated: false,
     drag_mode: NormalDrag {
