@@ -9,7 +9,7 @@
     - [Interaction](https://github.com/Synaptic-Simulations/behave/wiki/Interaction)
     - [Events](https://github.com/Synaptic-Simulations/behave/wiki/Events)
     - [Update](https://github.com/Synaptic-Simulations/behave/wiki/Update)
-    - InputEvent
+    - [InputEvent](https://github.com/Synaptic-Simulations/behave/wiki/Input-Event)
 - Other
     - [Types](https://github.com/Synaptic-Simulations/behave/wiki/Types)
     - [Expressions](https://github.com/Synaptic-Simulations/behave/wiki/Expressions)
