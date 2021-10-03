@@ -17,7 +17,7 @@ The template can then generate behavior expressions according to the arguments i
 6. [`interaction`](https://github.com/Synaptic-Simulations/behave/wiki/Interaction)
 7. [`events`](https://github.com/Synaptic-Simulations/behave/wiki/Events)
 8. [`update`](https://github.com/Synaptic-Simulations/behave/wiki/Update)
-9. `inputevent`
+9. [`inputevent`](https://github.com/Synaptic-Simulations/behave/wiki/Input-Event)
 
 ### Writing a template
 
