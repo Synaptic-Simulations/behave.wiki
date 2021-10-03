@@ -88,7 +88,6 @@ inputevent "MyInputEvent" {
     init: @{ @"O:InputEventValue, Bool" = false },
     watch: ["A:SomeSimVar", "L:SomeLocalVar"],
     inc: Setter {
-        param: @{ p0 },
         set: @{ @"B:MyInputEvent_Set" = @"B:MyInputEvent" + p0 },
         bindings: [Binding {
             alias: "MyInputEvent_IncrementByOne",
@@ -96,7 +95,6 @@ inputevent "MyInputEvent" {
         }]
     },
     dec: Setter {
-        param: @{ p0 },
         set: @{ @"B:MyInputEvent_Set" = @"B:MyInputEvent" - p0 },
         bindings: [Binding {
             alias: "MyInputEvent_DecrementByOne",
@@ -104,7 +102,6 @@ inputevent "MyInputEvent" {
         }]
     },
     set: Setter {
-        params: [@{ p0 }],
         set: @{ @"O:InputEventValue, Bool" = p0 },
         bindings: [none]
     }
