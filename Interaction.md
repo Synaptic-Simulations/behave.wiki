@@ -96,6 +96,7 @@ struct TrajectoryDrag {
     sync: bool, // If the animation should be synced with the drag
     use_lag: bool, // If the animation `lag` should be used while syncing the animation
 }
+```
 
 You can create an `interaction` like:
 ```rs
