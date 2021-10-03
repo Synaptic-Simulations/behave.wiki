@@ -49,7 +49,7 @@ struct Binding {
 ```rs
 // A setter of InputEvent values
 struct Setter {
-    set: code, // Code that runs to set the value. The implicit variable `value` contains the variable that was passed to the setter
+    set: code, // Code that runs to set the value. The implicit variable `p0` contains the variable that was passed to the setter
     bindings: [Binding] // An array of bindings to this setter
 }
 ```
