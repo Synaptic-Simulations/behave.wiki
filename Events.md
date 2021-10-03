@@ -15,8 +15,8 @@ enum Direction {
 struct Event {
     time: num, // The normalized (0 - 1) point during the animation
     direction: Direction, //  The direction at which to trigger the event
-    sounds: [str] = [], // The Wwise Events to play when the Event is triggered
-    effects: [str] = [] // The effects to play when the Event is triggered
+    sounds: [str] = [none], // The Wwise Events to play when the Event is triggered
+    effects: [str] = [none] // The effects to play when the Event is triggered
 }
 ```
 
