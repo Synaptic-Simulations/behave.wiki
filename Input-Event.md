@@ -79,7 +79,7 @@ inputevent "MyInputEvent" {
     tooltip_value: @{
         if @"O:InputEventValue, Bool" { "On" } else { "Off" }
     },
-    legacy_interaction: [InteractionTip.PrimaryDown]
+    legacy_interaction: [InteractionTip.PrimaryDown],
     lock_interaction: @{
         "This is a custom interaction message"
     },
