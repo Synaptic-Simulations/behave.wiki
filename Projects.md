@@ -5,19 +5,19 @@ A `behave` project can (and should) consist of many files:
 The file extension for `behave` files is `.beh`. You must follow this otherwise no secondary files will be detected or imported. 
 Secondary files can be placed in nested folders or alongside the main file.
 
-## Imports
+## Uses
 
-Every file can contain `import`s. They are used to bring items (`struct`s, `enum`s, `template`s, and functions) from secondary files into scope so they can be referred to by `Item` instead of `This.Very.Long.Path.To.My.Item`.
+Every file can contain `use`s. They are used to bring items (`struct`s, `enum`s, `template`s, and functions) from secondary files into scope so they can be referred to by `Item` instead of `This.Very.Long.Path.To.My.Item`.
 
-Imports are handled at a file level, so they are only allowed at the top level. You don't have to put them at the top of each file, but since they apply throughout the file and not just the usages below them, it is a *very* good idea to put them all at the top.
+Uses are handled at a scope level, so you can put them anywhere.
 
-An import statement is written:
-```py
-import Path.To.File.Or.Folder;
+A use statement is written:
+```rs
+use Path.To.File.Or.Folder;
 ```
-The path is relative to the main file, so `import This` would look for a file or a folder named `This` in the same folder as the main file.
+The path is relative to the main file, so `use This.That` would look for a file or a folder named `This` in the same folder as the main file.
 
-It will then bring everything inside `This` into scope. If `This` is a file, all the items inside it will be brought into scope. If `This` is a folder, all files and subfolders inside it will be brought into scope.
+It will then bring `That` into scope. If `That` is a file, all the items inside it will be brought into scope as `That.{item}`. If `That` is a folder, all files and subfolders inside it will be brought into scope as `That.{sub}`.
 
 ## Main File
 
